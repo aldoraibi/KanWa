@@ -1,0 +1,10 @@
+{
+  "name": "KanWa — كان وأخواتها",
+  "short_name": "KanWa",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": []
+}
